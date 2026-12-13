@@ -1,0 +1,284 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9dce6;
+    background-image: repeating-linear-gradient(
+        90deg,
+        #f4b9cd 0px,
+        #f4b9cd 12px,
+        #fff0f5 12px,
+        #fff0f5 24px
+    );
+    color: #21171d;
+    font-family: Georgia, serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: #fff5f8;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.logo {
+    display: inline-block;
+    background: #fff;
+    color: #171014;
+    border: 4px double #8e526b;
+    border-radius: 50%;
+    padding: 12px 45px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 35px;
+    box-shadow: 3px 4px 8px #777;
+    margin-bottom: 15px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #171014;
+    padding: 15px;
+    border-top: 3px solid #b87a92;
+    border-bottom: 3px solid #b87a92;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 18px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #f3a9c5;
+    text-decoration: underline;
+}
+
+/* HOME PAGE */
+
+.home {
+    background-color: #fff1f5;
+    border: 8px double #b77e96;
+    width: 85%;
+    margin: 45px auto;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    box-shadow: 0 5px 15px #a77c8c;
+}
+
+.home-text h3 {
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.home-text h1 {
+    color: #a34d72;
+    font-size: 55px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.home-text p {
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 450px;
+}
+
+.home img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border: 7px double #b77e96;
+    padding: 5px;
+    background: white;
+}
+
+/* PAGE TITLES */
+
+.page-title {
+    background-color: #fff1f5;
+    border: 6px double #b77e96;
+    width: 85%;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+}
+
+.page-title h1 {
+    color: #a34d72;
+    font-size: 42px;
+    font-style: italic;
+}
+
+.page-title p {
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+/* CONTENT */
+
+.content {
+    width: 85%;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: #fff1f5;
+    border: 5px double #b77e96;
+    line-height: 2;
+}
+
+.content h2 {
+    color: #a34d72;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+/* EDUCATION TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #b77e96;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #a34d72;
+    color: white;
+}
+
+td {
+    background-color: #ffe5ee;
+}
+
+ /** GALLERY **/
+
+.gallery {
+    width: 85%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    padding: 8px;
+    background: white;
+    border: 4px double #b77e96;
+    box-shadow: 3px 5px 10px #888;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background-color: #fff1f5;
+    border: 6px double #b77e96;
+    width: 75%;
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact-box h2 {
+    color: #a34d72;
+    font-style: italic;
+}
+
+.contact-box a {
+    color: #a34d72;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #171014;
+    color: #f3b4cb;
+    text-align: center;
+    padding: 25px;
+    border-top: 5px double #b77e96;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home img {
+        width: 220px;
+        height: 280px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        width: 92%;
+    }
+}
+
+/* MUSIC BOX */
+
+.music-box {
+    width: 85%;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #fff1f5;
+    border: 5px double #b77e96;
+    text-align: center;
+    box-shadow: 3px 5px 10px #888;
+}
+
+.music-box h2 {
+    color: #a34d72;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.music-box h3 {
+    color: #171014;
+    margin: 20px;
+}
+
+.music-box p {
+    line-height: 1.8;
+}
+
+.music-box audio {
+    width: 80%;
+    margin: 15px;
+}
